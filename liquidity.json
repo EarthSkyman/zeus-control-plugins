@@ -1,0 +1,11 @@
+{
+  "id": "liquidity-band",
+  "name": "Liquidity monitor",
+  "version": "1.0.0",
+  "api": 1,
+  "backends": ["cln", "lnd"],
+  "slot": "automation",
+  "description": "Count channels by local balance. Includes offline channels with known capacity. Changing this band does not change rebalance settings.",
+  "threshold": 25,
+  "metrics": ["below", "inside", "above", "local_percent"]
+}
